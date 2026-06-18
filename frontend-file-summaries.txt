@@ -1,0 +1,11 @@
+{
+  "frontend/src/App.tsx": "Main application component managing game state transitions between menu, playing, and leaderboard screens with proper score flow management using null instead of 0 to distinguish between \"no score\" and \"score of 0\", ensuring GameOverDialog always shows after any game completion.",
+  "frontend/src/pages/MainMenu.tsx": "Landing page with animated ducks, game controls, authentication, GameOverDialog integration, and animated footer link to BITTYONICP.COM with a thank you message displayed above it, now with \"Signed in as:\" text positioned at the top of the page and the thank you message in black color.",
+  "frontend/src/pages/GameScreen.tsx": "Core gameplay component with 3-second countdown, duck shooting mechanics, progressive difficulty, and reliable game-over detection that resets the gameOverTriggeredRef on mount, monitors ammo state with useEffect, and triggers game over callback consistently for any score including 0.",
+  "frontend/src/pages/Leaderboard.tsx": "Leaderboard display component with tabbed interface showing both all-time and weekly high scores, includes player details viewer and proper handling of historic scores, with the animated footer link removed per specification.",
+  "frontend/src/components/GameOverDialog.tsx": "Simplified modal dialog that displays final score and handles score submission flow with authentication and nickname registration, now invalidating both all-time and weekly leaderboard queries.",
+  "frontend/src/hooks/useQueries.ts": "Custom React Query hooks for backend operations including all-time and weekly leaderboard queries, score submission, nickname management, and admin status checking with proper query invalidation for both leaderboards.",
+  "frontend/src/index.css": "Global styles with dark theme color system using HSL values for consistent game aesthetics, plus custom animations for breathing effect and color rotation on the brand link, now with 50% larger font size (3rem desktop, 2.25rem mobile).",
+  "frontend/index.html": "HTML entry point with \"BITTY DUCK BLAST\" as the page title.",
+  "frontend/src/components/AdminPanel.tsx": "Admin-only component with password protection that provides UI controls for resetting the weekly leaderboard while preserving all-time scores, includes confirmation dialogs and clear documentation of reset behavior."
+}

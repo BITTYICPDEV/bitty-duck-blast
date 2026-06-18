@@ -1,0 +1,13 @@
+{
+  "templates": {
+    "declaration_generator": "blob-10",
+    "build_template": "1.0.0"
+  },
+  "components": {
+    "blob-storage": "2.0.3",
+    "authorization": "1.0.1"
+  },
+  "aiCoreVersion": "0.11.5",
+  "motokoVersion": "0.16.3-caffeine-4",
+  "failedMigrationVersion": "0.11.3"
+}
